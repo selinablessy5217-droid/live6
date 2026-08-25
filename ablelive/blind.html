@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>AbleLive | Blind Mode</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<nav class="topbar">
+
+    <a href="home.html" class="logo">
+        🤝 Able<span>Live</span>
+    </a>
+
+    <span class="mode-badge">
+        👁️ BLIND MODE
+    </span>
+
+</nav>
+
+
+<main class="page-container blind-page">
+
+    <section class="section-title">
+
+        <div class="big-emoji">
+            👁️
+        </div>
+
+        <h1>
+            Voice Assistance
+        </h1>
+
+        <p>
+            Speak naturally. AbleLive converts your speech into text.
+        </p>
+
+    </section>
+
+
+    <section class="voice-card">
+
+    <button
+        class="huge-mic"
+        onclick="startVoiceRecognition()"
+        aria-label="Start microphone">
+
+        🎤
+
+    </button>
+
+    <h2 id="voiceStatus">
+        🎤 Tap the microphone and speak
+    </h2>
+
+    <div id="voiceResult" class="large-result">
+        Waiting for your command...
+    </div>
+
+</section>
+
+
+<section class="result-card">
+
+    <h2>💬 Voice → Text</h2>
+
+    <div
+        id="voiceResult"
+        class="large-result">
+
+        Nothing yet.
+
+    </div>
+
+    <button
+        class="primary-btn"
+        onclick="speakTextFromResult()">
+
+        🔊 READ TEXT ALOUD
+
+    </button>
+
+</section>
+
+
+<section class="tool-card">
+
+    <h2>🗣️ Voice Commander</h2>
+
+    <p>Try saying:</p>
+
+    <ul>
+        <li>🎤 "Open emergency"</li>
+        <li>🎤 "Open communication"</li>
+        <li>🎤 "Open trusted people"</li>
+        <li>🎤 "Go home"</li>
+        <li>🎤 "Open settings"</li>
+    </ul>
+
+</section>
+
+
+    <section class="result-card">
+
+        <h2>💬 What I Heard</h2>
+
+        <div id="voiceResult"
+             class="large-result">
+
+            Nothing yet.
+
+        </div>
+
+        <button class="primary-btn"
+                onclick="speakTextFromResult()">
+
+            🔊 READ IT ALOUD
+
+        </button>
+
+    </section>
+
+
+    <section class="voice-actions">
+
+        <a href="communication.html"
+           class="big-action">
+
+            💬 Communication
+
+        </a>
+
+        <a href="emergency.html"
+           class="big-action emergency-link">
+
+            🆘 Emergency
+
+        </a>
+
+    </section>
+
+</main>
+<script src="js/app.js"></script>
+<script src="js/speech.js"></script>
+
+<script>
+
+window.addEventListener("load", function () {
+
+    setTimeout(function () {
+        startVoiceRecognition();
+    }, 1000);
+
+});
+
+</script>
+</body>
+</html>

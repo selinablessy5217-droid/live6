@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>AbleLive | Communication</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<nav class="topbar">
+
+<a href="home.html" class="logo">
+🤝 Able<span>Live</span>
+</a>
+
+<span class="mode-badge">
+💬 COMMUNICATION
+</span>
+
+</nav>
+
+
+<main class="page-container">
+
+<section class="section-title">
+
+<h1>💬 Communication Center</h1>
+
+<p>
+Express yourself in the way that works best for you.
+</p>
+
+</section>
+
+
+<section class="tool-card">
+
+<h2>Your Message</h2>
+
+<textarea
+id="communicationText"
+placeholder="Type your message...">
+</textarea>
+
+<div class="button-row">
+
+<button class="primary-btn"
+onclick="communicationSpeak()">
+
+🔊 SPEAK
+
+</button>
+
+<button class="secondary-btn"
+onclick="clearCommunication()">
+
+🗑️ CLEAR
+
+</button>
+
+</div>
+
+</section>
+
+
+<section class="tool-card">
+
+<h2>⚡ Quick Messages</h2>
+
+<div class="quick-grid">
+
+<button onclick="quickCommunication('Hello')">
+👋 Hello
+</button>
+
+<button onclick="quickCommunication('Yes')">
+👍 Yes
+</button>
+
+<button onclick="quickCommunication('No')">
+👎 No
+</button>
+
+<button onclick="quickCommunication('I need water')">
+💧 Water
+</button>
+
+<button onclick="quickCommunication('I need food')">
+🍎 Food
+</button>
+
+<button onclick="quickCommunication('I need medicine')">
+💊 Medicine
+</button>
+
+<button onclick="quickCommunication('I need the toilet')">
+🚻 Toilet
+</button>
+
+<button onclick="quickCommunication('I need help')">
+🆘 Help
+</button>
+
+</div>
+
+</section>
+
+</main>
+
+<script src="js/app.js"></script>
+<script src="js/speech.js"></script>
+
+</body>
+</html>

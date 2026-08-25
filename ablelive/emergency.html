@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>AbleLive | Emergency</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body class="emergency-page">
+
+<nav class="topbar">
+
+<a href="home.html" class="logo">
+🤝 Able<span>Live</span>
+</a>
+
+</nav>
+
+
+<main class="page-container">
+
+<section class="emergency-header">
+
+<div>
+🆘
+</div>
+
+<h1>
+Emergency Assistance
+</h1>
+
+<p>
+I'm here with you. Choose what you need.
+</p>
+
+</section>
+
+
+<section class="emergency-grid">
+
+<button onclick="chooseEmergency('Medical Emergency')">
+🚑
+<strong>Medical</strong>
+</button>
+
+<button onclick="chooseEmergency('I am in danger')">
+⚠️
+<strong>Danger</strong>
+</button>
+
+<button onclick="chooseEmergency('There is a fire')">
+🔥
+<strong>Fire</strong>
+</button>
+
+<button onclick="chooseEmergency('I am injured')">
+🩹
+<strong>Injury</strong>
+</button>
+
+<button onclick="chooseEmergency('I need medicine')">
+💊
+<strong>Medicine</strong>
+</button>
+
+<button onclick="chooseEmergency('I need help')">
+🆘
+<strong>General Help</strong>
+</button>
+
+</section>
+
+
+<section class="tool-card emergency-summary">
+
+<h2>🚨 Help Request</h2>
+
+<div id="emergencyMessage">
+Choose an emergency type.
+</div>
+
+
+<button
+class="location-btn"
+onclick="getEmergencyLocation()">
+
+📍 GET MY LOCATION
+
+</button>
+
+
+<div id="locationResult">
+Location not requested.
+</div>
+
+
+<a href="help-request.html"
+class="primary-btn emergency-send">
+
+🚨 CONTINUE
+
+</a>
+
+</section>
+
+</main>
+
+
+<script src="js/app.js"></script>
+<script src="js/emergency.js"></script>
+
+</body>
+</html>

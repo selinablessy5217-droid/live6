@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>AbleLive | Deaf Mode</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<nav class="topbar">
+
+    <a href="home.html" class="logo">
+        🤝 Able<span>Live</span>
+    </a>
+
+    <span class="mode-badge">
+        🤟 DEAF MODE
+    </span>
+
+</nav>
+
+
+<main class="page-container">
+
+    <section class="section-title">
+
+        <div class="big-emoji">
+            🤟
+        </div>
+
+        <h1>
+            Visual Communication
+        </h1>
+
+        <p>
+            Type your message and let AbleLive speak it aloud.
+        </p>
+
+    </section>
+
+
+    <section class="tool-card">
+
+        <h2>💬 Type Your Message</h2>
+
+        <textarea
+            id="deafText"
+            placeholder="Example: I need some water..."
+            aria-label="Message to speak">
+        </textarea>
+
+        <button class="primary-btn"
+                onclick="speakDeafMessage()">
+
+            🔊 SPEAK MY MESSAGE
+
+        </button>
+
+    </section>
+
+
+    <section class="tool-card">
+
+        <h2>💬 Quick Communication</h2>
+
+        <div class="quick-grid">
+
+            <button onclick="deafQuick('Hello')">👋 Hello</button>
+
+            <button onclick="deafQuick('Yes')">👍 Yes</button>
+
+            <button onclick="deafQuick('No')">👎 No</button>
+
+            <button onclick="deafQuick('I need water')">💧 Water</button>
+
+            <button onclick="deafQuick('I need food')">🍎 Food</button>
+
+            <button onclick="deafQuick('I need medicine')">💊 Medicine</button>
+
+            <button onclick="deafQuick('I need the toilet')">🚻 Toilet</button>
+
+            <button onclick="deafQuick('I want to go home')">🏠 Home</button>
+
+            <button onclick="deafQuick('Please stay with me')">❤️ Stay</button>
+
+            <button onclick="deafQuick('I need help')">🆘 Help</button>
+
+        </div>
+
+    </section>
+
+
+    <section class="tool-card">
+
+        <h2>🆘 Emergency</h2>
+
+        <p>
+            No speaking required.
+        </p>
+
+        <a href="emergency.html"
+           class="emergency-btn">
+
+            EMERGENCY
+
+        </a>
+
+    </section>
+
+</main>
+
+<script src="js/app.js"></script>
+<script src="js/speech.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>AbleLive | Easy Control</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<nav class="topbar">
+
+    <a href="home.html" class="logo">
+        🤝 Able<span>Live</span>
+    </a>
+
+    <span class="mode-badge">
+        🦽 EASY CONTROL
+    </span>
+
+</nav>
+
+
+<main class="page-container">
+
+    <section class="section-title">
+
+        <div class="big-emoji">
+            🦽
+        </div>
+
+        <h1>
+            Easy Control Mode
+        </h1>
+
+        <p>
+            Large controls and voice assistance.
+        </p>
+
+    </section>
+
+
+    <section class="tool-card">
+
+        <button class="huge-mic"
+                onclick="startMotorVoice()">
+
+            🎤
+
+        </button>
+
+        <h2 id="motorStatus">
+            Say a command
+        </h2>
+
+    </section>
+
+
+    <section class="large-control-grid">
+
+        <button onclick="motorSpeak('I need water')">
+            💧
+            <strong>WATER</strong>
+        </button>
+
+        <button onclick="motorSpeak('I need food')">
+            🍎
+            <strong>FOOD</strong>
+        </button>
+
+        <button onclick="motorSpeak('I need medicine')">
+            💊
+            <strong>MEDICINE</strong>
+        </button>
+
+        <button onclick="motorSpeak('I want to go home')">
+            🏠
+            <strong>HOME</strong>
+        </button>
+
+        <button onclick="motorSpeak('Please stay with me')">
+            ❤️
+            <strong>STAY</strong>
+        </button>
+
+        <button class="danger-large"
+                onclick="location.href='emergency.html'">
+
+            🆘
+            <strong>HELP</strong>
+
+        </button>
+
+    </section>
+
+</main>
+
+<script src="js/app.js"></script>
+<script src="js/speech.js"></script>
+
+</body>
+</html>
